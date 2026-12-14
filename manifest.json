@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "product": "just1-compagnon",
+  "channel": "stable",
+  "latest_version": "2.2.9",
+  "minimum_supported_version": "2.2.9",
+  "mandatory": false,
+  "release_notes": "Initialisation du serveur de mises a jour. Aucune mise a jour n'est publiee pour le moment.",
+  "published_at": null,
+  "files": [],
+  "deleted_paths": [],
+  "full_package": null,
+  "signature": null
+}
