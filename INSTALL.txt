@@ -1,0 +1,25 @@
+JUST1 COMPAGNON 2.2.9 — INSTALLATION WINDOWS
+===========================================
+
+POUR LA PERSONNE QUI CONSTRUIT L’INSTALLATEUR :
+1. Décompresser l’archive complète.
+2. Double-cliquer sur Creer_Installateur.bat.
+3. Le script détecte Python 3.13 et Inno Setup 6 ; s’ils manquent, il tente de les installer via WinGet.
+4. Il prépare pip, installe les dépendances, construit l’application autonome et compile Just1Compagnon-Setup.exe.
+5. Le dossier Output_Installateur s’ouvre automatiquement à la fin.
+
+POUR LES JOUEURS QUI INSTALLENT L’APPLICATION :
+1. Double-cliquer sur Just1Compagnon-Setup.exe.
+2. Suivre l’assistant d’installation.
+3. Lancer Just1 Compagnon depuis le raccourci du Bureau ou le menu Démarrer.
+Aucun Python, pip ou Inno Setup n’est nécessaire sur leur ordinateur : Python est embarqué dans l’application construite avec PyInstaller.
+
+AUTOMATISATION :
+Le PC de construction doit être sous Windows, connecté à Internet si des outils manquent, et disposer de WinGet (App Installer). Les installations peuvent être bloquées par les politiques Windows, les droits du compte ou un antivirus ; dans ce cas le journal indique l’étape en échec.
+
+ASSISTANT FLOTTANT :
+- Ctrl + Maj + J : afficher / masquer le canard assistant.
+- Toutes les 30 secondes : nouveau conseil animé si le canard est visible.
+- Un animal détecté à moins de 20 m déclenche l'animation jumelles et son identification, si les données radar sont disponibles.
+- Le bouton « J'ai trouvé des traces » ouvre les conseils d'observation à la loupe.
+- Pour une superposition fiable, régler le jeu en mode fenêtré sans bordure.

@@ -1,0 +1,5 @@
+JUST1 COMPAGNON — CARTES EN COULEUR
+
+Les fonds de carte sont des traitements colorimétriques des cartes originales présentes dans Waypoint. Leur géométrie, les routes, les lignes de relief et l'orientation sont conservées ; les dimensions sont multipliées par deux pour un affichage plus net au zoom. Cette colorisation cartographique n'est pas une image satellite et n'ajoute pas de nouvelles données topographiques.
+
+Les cartes et autres éléments issus du jeu restent la propriété de Expansive Worlds / Avalanche Studios / THQ Nordic. Voir NOTICE.md dans le dossier Waypoint.
