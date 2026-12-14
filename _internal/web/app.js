@@ -4634,6 +4634,27 @@
     });
   }
 
+  // Manual update check. The local desktop bridge starts the same signed updater
+  // used at launch; installation is applied after the user closes the app.
+  (function setupManualUpdateCheck() {
+    var button = document.getElementById("checkForUpdatesButton");
+    var status = document.getElementById("updateCheckStatus");
+    var version = document.getElementById("installedAppVersion");
+    if (!button || !status) return;
+    fetchJson("/api/ping").then(function (info) {
+      if (info && info.version && version) version.textContent = info.version;
+    }).catch(function () {});
+    button.addEventListener("click", function () {
+      button.disabled = true;
+      status.textContent = t("Update status checking");
+      fetch("/api/update/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" })
+        .then(function (response) { return response.json().then(function (data) { if (!response.ok) throw new Error(data.message || response.statusText); return data; }); })
+        .then(function (data) { status.textContent = data.message || t("Update status checking"); })
+        .catch(function (error) { status.textContent = t("Update status error", { message: error.message || String(error) }); })
+        .finally(function () { button.disabled = false; });
+    });
+  })();
+
   function bootSafely() {
     boot().catch(function (err) {
       console.warn("[waypoint] startup failed:", err && err.stack ? err.stack : err);
