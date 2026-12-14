@@ -2727,3 +2727,28 @@ input:focus, select:focus, textarea:focus { outline: 2px solid rgba(228,173,85,.
 /* 2.2.9 — clickable animal rows centre the interactive map. */
 .animal-row.is-focusable { cursor: pointer; }
 .animal-row.is-focusable:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+
+/* ── Just1 Compagnon 2.2.14 : fond camouflage forestier ────────────────────
+   Motif organique feuillages / sous-bois, sans image distante.
+   Les panneaux restent translucides pour préserver la lisibilité.
+*/
+html, body {
+  background-color: #10170e;
+}
+body {
+  background-image:
+    radial-gradient(ellipse 28% 22% at 12% 18%, rgba(87, 105, 42, .78) 0 42%, transparent 72%),
+    radial-gradient(ellipse 32% 26% at 76% 14%, rgba(105, 73, 35, .76) 0 38%, transparent 72%),
+    radial-gradient(ellipse 35% 28% at 42% 68%, rgba(38, 66, 39, .82) 0 40%, transparent 74%),
+    radial-gradient(ellipse 25% 22% at 91% 78%, rgba(111, 83, 39, .72) 0 40%, transparent 72%),
+    radial-gradient(ellipse 24% 20% at 9% 88%, rgba(48, 73, 37, .82) 0 42%, transparent 74%),
+    radial-gradient(ellipse 18% 16% at 58% 36%, rgba(121, 93, 48, .55) 0 38%, transparent 72%),
+    repeating-linear-gradient(128deg,
+      rgba(9, 20, 13, .52) 0 13px,
+      rgba(31, 48, 27, .12) 13px 31px,
+      rgba(6, 14, 10, .35) 31px 45px,
+      transparent 45px 68px),
+    linear-gradient(145deg, #172317 0%, #30291a 48%, #101b12 100%);
+  background-attachment: fixed;
+}
